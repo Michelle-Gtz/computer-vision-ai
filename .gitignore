@@ -1,0 +1,21 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Datos generados en tiempo de ejecución
+data/db/
+attendance/attendance.csv
+attendance/processed/
+
+# Editores / SO
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
